@@ -31,8 +31,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [Add solution URL here](https://github.com/msnellen0001-coder/faq-accordion-main.git)
+- Live Site URL: [Add live site URL here](https://msnellen0001-coder.github.io/faq-accordion-main/)
 
 ## My process
 
